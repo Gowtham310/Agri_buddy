@@ -1,8 +1,8 @@
-# 🌿 Agri Buddy – Crop Disease Detection
+#  Agri Buddy – Crop Disease Detection
 
 An AI-powered MERN stack web app that detects crop diseases from uploaded images and provides treatment suggestions.
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 - Node.js 18+
@@ -26,21 +26,21 @@ App runs at **http://localhost:5173**
 
 ---
 
-## 🌱 Features
-- 📸 **Image Upload** – Drag & drop or click to upload crop photos
-- 🤖 **AI Disease Detection** – Powered by Plant.id API (demo mode if no key)
-- 💊 **Treatment Suggestions** – Organic 🌿 and Chemical 🧪 remedies
-- 📋 **Scan History** – All scans saved to MongoDB
-- 🎨 **Premium Dark UI** – Glassmorphism, animations, fully responsive
+##  Features
+-  **Image Upload** – Drag & drop or click to upload crop photos
+-  **AI Disease Detection** – Powered by Plant.id API (demo mode if no key)
+-  **Treatment Suggestions** – Organic  and Chemical  remedies
+-  **Scan History** – All scans saved to MongoDB
+-  **Premium Dark UI** – Glassmorphism, animations, fully responsive
 
-## 🔑 Adding a Real API Key (Optional)
+##  Adding a Real API Key (Optional)
 1. Get a free key at [plant.id](https://plant.id/)
 2. Open `server/.env`
 3. Set `PLANT_API_KEY=your_key_here`
 
 Without a key, the app runs in **Demo Mode** with realistic mock detections.
 
-## 📁 Project Structure
+##  Project Structure
 ```
 agri_buddy/
 ├── server/          # Express.js backend
@@ -55,7 +55,7 @@ agri_buddy/
         └── services/    # Axios API calls
 ```
 
-## 🔌 API Endpoints
+##  API Endpoints
 | Method | Endpoint | Description |
 |--------|----------|-------------|
 | POST | `/api/scan` | Upload image + detect disease |
